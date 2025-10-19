@@ -1,0 +1,15 @@
+{
+    "name": "acf/logotypes",
+    "title": "Logotypy",
+    "description": "Logotypy",
+    "category": "formatting",
+    "icon": "cover-image",
+    "keywords": ["columns"],
+    "acf": {
+        "mode": "preview", 
+        "renderTemplate": "logotypes.php"
+    },
+    "supports": {
+        "anchor": true
+    }
+}

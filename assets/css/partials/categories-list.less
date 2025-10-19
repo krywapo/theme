@@ -1,0 +1,40 @@
+@import 'vars';
+
+.categories-list {
+    margin: 20px 0;
+
+    .cat {
+        a {
+            background-color: @default;
+            color: @white;
+            text-align: center;
+            font-family: @heading;
+            font-weight: 500;
+            font-size: 20px;
+            display: block;
+            padding: 23px 10px;
+            margin-bottom: 16px;
+            border-left: 10px solid transparent;
+            transition: 0.3s;
+            text-decoration: none;
+
+            @media @tablet_small, @tablet_big {
+                min-height: 106px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+            }
+
+            &:hover {
+                border-left: 10px solid @pink;
+            }
+        }
+    }
+
+    h2 {
+        font-size: 30px;
+        font-weight: 700;
+        text-align: center;
+        margin-bottom: 30px;
+    }
+}

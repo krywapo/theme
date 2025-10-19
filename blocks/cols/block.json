@@ -1,0 +1,15 @@
+{
+    "name": "acf/cols",
+    "title": "Kolumny",
+    "description": "Pole tekstowe w kolumnach",
+    "category": "formatting",
+    "icon": "columns",
+    "keywords": ["columns"],
+    "acf": {
+        "mode": "preview", 
+        "renderTemplate": "cols.php"
+    },
+    "supports": {
+        "anchor": true
+    }
+}

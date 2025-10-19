@@ -1,0 +1,40 @@
+@import 'vars';
+
+.count {
+    padding-top: 20px;
+
+    .count-item {
+        margin-bottom: 50px;
+
+        .number {
+            font-size: 70px;
+            line-height: 1;
+            font-weight: 900;
+            font-family: @heading;
+            color: @pink;
+
+            @media @phone {
+                font-size: 40px;
+            }
+        }
+
+        .number-col {
+            width: 13%;
+        }
+
+        .text-col {
+            width: 87%;
+        }
+
+        .count-content {
+            h2, h3, h4 {
+                margin-bottom: 20px;
+            }
+
+            p {
+                font-family: @heading;
+                color: @default;
+            }
+        }
+    }
+}

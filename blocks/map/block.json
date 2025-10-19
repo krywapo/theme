@@ -1,0 +1,15 @@
+{
+    "name": "acf/map",
+    "title": "Google map",
+    "description": "Pole z mapą",
+    "category": "map",
+    "icon": "admin-site-alt2",
+    "keywords": ["text_image"],
+    "acf": {
+        "mode": "preview", 
+        "renderTemplate": "map.php"
+    },
+    "supports": {
+        "anchor": true
+    }
+}

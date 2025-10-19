@@ -1,0 +1,15 @@
+{
+    "name": "acf/latest-news",
+    "title": "Ostatnie wpisy",
+    "description": "Pole z ostatnimi wpisami",
+    "category": "latest-news",
+    "icon": "admin-post",
+    "keywords": ["latest-news"],
+    "acf": {
+        "mode": "preview", 
+        "renderTemplate": "latest-news.php"
+    },
+    "supports": {
+        "anchor": true
+    }
+}

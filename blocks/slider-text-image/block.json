@@ -1,0 +1,15 @@
+{
+    "name": "acf/slider-text-image",
+    "title": "Slider tekst + zdjęcie",
+    "description": "Pole z sliderem",
+    "category": "formatting",
+    "icon": "images-alt",
+    "keywords": ["slider-text-image"],
+    "acf": {
+        "mode": "preview", 
+        "renderTemplate": "slider-text-image.php"
+    },
+    "supports": {
+        "anchor": true
+    }
+}

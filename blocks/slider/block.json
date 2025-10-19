@@ -1,0 +1,15 @@
+{
+    "name": "acf/slider",
+    "title": "Slider",
+    "description": "Pole z sliderem",
+    "category": "formatting",
+    "icon": "embed-photo",
+    "keywords": ["slider"],
+    "acf": {
+        "mode": "preview", 
+        "renderTemplate": "slider.php"
+    },
+    "supports": {
+        "anchor": true
+    }
+}

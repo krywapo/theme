@@ -1,0 +1,15 @@
+{
+    "name": "acf/accordion",
+    "title": "Akordeon",
+    "description": "Pola rozwijane",
+    "category": "formatting",
+    "icon": "menu-alt3",
+    "keywords": ["accordion"],
+    "acf": {
+        "mode": "preview", 
+        "renderTemplate": "accordion.php"
+    },
+    "supports": {
+        "anchor": true
+    }
+}

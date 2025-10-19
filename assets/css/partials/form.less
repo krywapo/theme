@@ -1,0 +1,52 @@
+@import 'vars';
+
+.form {
+    padding: 50px 0;
+
+    p {
+        color: @white; 
+    } 
+
+    .form-content {
+        margin-bottom: 100px;
+
+        @media @phone, @tablet_small {
+            margin-bottom: 40px;
+        } 
+    }
+
+    @media @phone, @tablet_small {
+        img {
+            margin-bottom: 40px;
+        } 
+    } 
+
+    .wpcf7 {
+        label {
+            font-size: 12px;
+            line-height: 14px;
+        }
+
+        p {
+            margin-bottom: 12px;
+        }
+
+        input[type="file"] {
+            background: none;
+            padding: 0;
+            color: @white;
+        } 
+
+        textarea {
+            height: 120px;
+        }
+
+        .wpcf7-response-output {
+            color: @white;
+        }
+
+        .wpcf7-submit {
+            width: 100%;
+        }
+    }
+}

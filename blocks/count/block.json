@@ -1,0 +1,15 @@
+{
+    "name": "acf/count",
+    "title": "Kolumny z liczbami",
+    "description": "Kolumny z liczbami",
+    "category": "formatting",
+    "icon": "editor-ol",
+    "keywords": ["count"],
+    "acf": {
+        "mode": "preview", 
+        "renderTemplate": "count.php"
+    },
+    "supports": {
+        "anchor": true
+    }
+}

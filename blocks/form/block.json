@@ -1,0 +1,15 @@
+{
+    "name": "acf/form",
+    "title": "Formularz",
+    "description": "form",
+    "category": "formatting",
+    "icon": "email-alt",
+    "keywords": ["form"],
+    "acf": {
+        "mode": "preview", 
+        "renderTemplate": "form.php"
+    },
+    "supports": {
+        "anchor": true
+    }
+}

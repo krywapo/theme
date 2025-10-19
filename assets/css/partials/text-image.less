@@ -1,0 +1,94 @@
+@import 'vars';
+
+.text-image {
+    padding-bottom: 50px;
+
+    // &:first-child {
+    //     padding-top: 50px;
+    // }
+
+    &.hide-bottom-margin {
+        padding-bottom: 0;
+    }
+
+    @media @tablet_small,@phone {
+        padding-top: 20px;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+        position: relative;
+        margin-bottom: 10px;
+        padding-bottom: 10px; 
+        line-height: 75px;
+    }
+
+    h1 {
+        font-size: 70px; 
+    }
+
+    
+    h3 {
+        line-height: 100%;
+        margin-bottom: 30px;
+    }
+
+    .sub-text {
+        margin-top: 100px;
+        font-size: 13px;
+        line-height: 100%;
+
+        p {
+            font-size: 13px;
+            line-height: 100%;
+        }
+    }
+    .text-container {
+        @media @tablet_small,@phone {
+            margin-bottom: 40px;
+        }
+    }
+
+    .button-container {
+        margin-top: 30px;
+    }
+
+    .text {
+        padding-right: 50px;
+
+        @media @phone, @tablet_small {
+            padding-right: 0;
+        }
+    }
+
+    .left {
+        .text-container {
+            order: 2;
+
+            @media @phone, @tablet_small {
+                margin-bottom: 0;
+            }
+        }
+        .image-container {
+            order: 1;
+        }
+        .text {
+            padding-left: 50px;
+            padding-right: 0;
+ 
+            @media @phone, @tablet_small {
+                padding-left: 0;
+                margin-top: 40px;
+            }
+        }
+    }
+}
+
+.page-id-3643 {
+    .text-image {
+        .table-s {
+            td {
+                padding-bottom: 8px;
+            }
+        }
+    }
+}

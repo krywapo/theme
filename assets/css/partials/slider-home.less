@@ -1,0 +1,147 @@
+@import 'vars';
+
+.slider-home {
+
+    @media @tablet_small,@phone {
+        min-height: 420px;
+        padding-top: 0;
+        margin-top: 0;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+        position: relative;
+    }
+
+    strong {
+        font-size: 22px;
+        margin-bottom: 10px;
+        display: inline-block;
+    }
+
+    .image-container {
+        @media @tablet_small,@phone {
+            margin-bottom: 20px;
+        }
+    }
+
+    .content {
+        color: @black;
+        padding-top: 10%;
+
+        h1, h2, h3 {
+            font-weight: 700;
+        }
+
+        h1, h2 {
+            font-size: 80px;
+            margin-bottom: 0;
+
+            @media @tablet_small,@phone {
+                font-size: 40px;
+            }
+        } 
+
+        h3 {
+            font-size: 20px;
+            margin-bottom: 15px;
+
+            @media @tablet_small,@phone { 
+                font-size: 18px;
+            }
+        }
+
+        p {
+            font-size: 16px;
+
+            @media @tablet_small,@phone {
+                margin-bottom: 10px;
+            }
+        }
+    }
+
+    .buttons {
+        display: flex;
+        align-items: center;
+        margin-bottom: 130px;
+
+        @media @tablet_small,@phone {
+            margin-bottom: 100px;
+        }
+
+        .button {
+            @media @tablet_small,@phone {
+                padding: 18px 30px !important;
+            }
+        }
+    }
+
+    .content-container {
+        display: inline-block;
+    }
+
+    .button-container {
+        margin-top: 40px;
+
+        &:first-child > a {
+            background-color: @default !important;
+            border-color: @default !important;
+            margin-right: 20px;
+
+            &:hover {
+                // background-color: @pink !important;
+                // border-color: @pink !important;
+                transform: scale(1.1);
+            }
+        }
+
+        &:last-child > a {
+            &:hover {
+                background-color: @pink !important;
+                border-color: @pink !important;
+                transform: scale(1.1);
+            }
+        }
+    }
+
+    .owl-carousel-slider, .owl-stage-outer, .owl-stage {
+        height: 100%;
+
+        .item {
+            font-size: 34px;
+            font-family: @heading;
+            color: @default;
+
+            @media @tablet_small, @phone {
+                font-size: 24px;
+                line-height: 100%;
+                margin-top: 30px;
+            }
+        }
+    }
+}
+
+.owl-carousel {
+    .owl-dots {
+        text-align: center;
+        margin-top: -120px;
+        z-index: 1;
+        position: relative;
+
+        @media @tablet_small,@phone {
+            margin-top: 0;
+        }
+
+        .owl-dot {
+            width: 12px;
+            height: 12px;
+            background: none;
+            border-radius: 100%;
+            margin-left: 10px;
+            border: 1px solid @pink;
+
+            &.active {
+                background: @pink;
+            }
+        }
+    }
+}

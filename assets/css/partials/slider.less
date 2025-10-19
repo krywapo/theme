@@ -1,0 +1,117 @@
+@import 'vars';
+
+.slider {
+    margin-top: 50px 0;
+
+    .item {
+        background: @white;
+    }
+
+    .image-container {
+        @media @tablet_small, @phone {
+            display: none;
+        }
+    }
+
+    .r-desc {
+        max-width: 700px;
+
+        h2 {
+            font-size: 86px;
+            font-weight: 900;
+            line-height: 60px;
+            padding-top: 10px;
+        }
+
+        h4 {
+            font-size: 24px;
+            line-height: 24px;
+            font-weight: 300;
+            margin: 20px 0;
+        }
+
+        p {
+            margin-bottom: 17px;
+            font-size: 16px;
+            font-weight: 400;
+            line-height: 26px;
+        }
+    }
+
+    .owl-nav {
+        position: absolute;
+        top: 280px;
+    }
+
+    .owl-prev, .owl-next {
+        width: 40px;
+        height: 40px;
+        color: black !important;
+        margin-right: 20px;
+
+        &:focus {
+            outline: none !important;
+        }
+
+        &::before {
+            content: '';
+            background-size: 28px;
+            background-repeat: no-repeat;
+            background-position: center;
+            width: 45px;
+            height: 45px;
+            display: block;
+            border: 2px solid @black;
+            border-radius: 100px;
+        }
+    }
+
+    .owl-prev {
+        &::before {
+            background-image: url('../../img/arrow-left-slider.svg');
+        }
+
+        &:hover::before {
+            background-image: url('../../img/arrow-left-slider.svg');
+        }
+    }
+    .owl-next {
+        &::before {
+            background-image: url('../../img/arrow-right-slider.svg');
+        }
+
+        &:hover::before {
+            background-image: url('../../img/arrow-right-slider.svg');
+        }
+    }
+
+    .owl-theme {
+        .owl-nav {
+            span {
+                display: none;
+            }
+        }
+
+        [class*=owl-]:hover {
+            background: none !important;
+        }
+    }
+
+    @media (max-width: 1180px) {
+        .owl-carousel {
+            padding: 0 15px;
+        }
+    }
+
+    @media (max-width: 768px) {
+        .owl-carousel {
+            padding: 0 15px;
+        }
+        .owl-nav {
+            position: relative;
+            top: 0;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+    }
+}

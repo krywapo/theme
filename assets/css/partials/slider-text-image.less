@@ -1,0 +1,51 @@
+@import 'vars';
+
+.slider-text-image {
+    .content-container {
+        h1, h3, h4, h5, h6 {
+            font-weight: 600;
+            font-size: 34px;
+            position: relative;
+            margin-bottom: 30px;
+        }
+
+        h2 {
+            font-size: 18px;
+            font-weight: 400;
+            position: relative;
+            padding-left: 50px;
+
+            &::after {
+                content: "";
+                position: absolute;
+                width: 35px;
+                height: 3px;
+                background: @pink;
+                left: 0;
+                bottom: 12px;
+                -webkit-transition: 0.3s;
+                transition: 0.3s;
+            }
+        }
+
+        .content {
+            padding-left: 20px;
+        }
+    }
+
+    .image {
+        @media @tablet_small,@phone {
+            margin-bottom: 20px;
+        }
+    }
+
+    .owl-carousel {
+        .owl-dots {
+            margin: 50px 0;
+
+            @media @tablet_small,@phone {
+                margin: 20px 0;
+            }
+        }
+    }
+}

@@ -1,0 +1,15 @@
+{
+    "name": "acf/boxes",
+    "title": "Boxy",
+    "description": "Boxy",
+    "category": "formatting",
+    "icon": "slides",
+    "keywords": ["boxes"],
+    "acf": {
+        "mode": "preview", 
+        "renderTemplate": "boxes.php"
+    },
+    "supports": {
+        "anchor": true
+    }
+}

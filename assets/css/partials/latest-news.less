@@ -1,0 +1,105 @@
+@import 'vars';
+
+.latest-posts {
+
+    .post-item {
+        margin-bottom: 40px;
+
+        @media @tablet_small,@phone {
+            margin-bottom: 0;
+        }
+
+        .post-container {
+            position: relative;
+            min-height: 400px;
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            justify-content: flex-end;
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+
+            @media @tablet_small,@phone {
+                margin-bottom: 20px;
+                min-height: auto;
+            }
+
+            .title {
+                font-size: 21px;
+                font-weight: 400;
+                line-height: 32px;
+                margin: 20px 0;
+                position: relative;
+                font-family: @heading;
+                min-height: 65px;
+            }
+
+            .link {
+                background-image: url('../../img/arrow-double-pink.svg');
+                background-size: 12px;
+                background-position: center right;
+                background-repeat: no-repeat;
+                display: inline-block;
+                padding-right: 20px;
+                line-height: 26px;
+                font-weight: 700;
+            }
+    
+            .button {
+                background: none !important;
+                color: @pink !important;
+                border: none !important;
+                padding: 0 !important;
+                font-weight: 700 !important;
+                text-transform: uppercase;
+                font-size: 13px !important;
+            } 
+    
+            .content {
+                line-height: 21px;
+                font-size: 14px;
+                color: @default;
+                margin-bottom: 20px;
+                min-height: 65px;
+                letter-spacing: 0.5px;
+                font-weight: 400;
+            }
+    
+            .date-container {
+                border-top: 1px solid #cecece;
+                display: block;
+                width: 100%;
+                margin-top: 15px;
+                padding-top: 15px;
+    
+                .date {
+                    line-height: 1.3em;
+                    font-size: 12px;
+                    color: @gray;
+                }
+            }
+
+            .cats {
+                position: absolute;
+                top: 0;
+                right: 0;
+
+                .band {
+                    background: @default;
+                    color: @white;
+                    padding: 10px 20px;
+                    text-transform: uppercase;
+                    margin-bottom: 5px;
+                    text-align: center;
+                }
+            }
+        }
+    }
+
+    .owl-carousel {
+        .post-item {
+            margin-bottom: 0;
+        }
+    }
+}   

@@ -1,0 +1,15 @@
+{
+    "name": "acf/baner",
+    "title": "Baner",
+    "description": "Pole z Banerem",
+    "category": "formatting",
+    "icon": "images-alt",
+    "keywords": ["banner"],
+    "acf": {
+        "mode": "preview", 
+        "renderTemplate": "baner.php"
+    },
+    "supports": {
+        "anchor": true
+    }
+}

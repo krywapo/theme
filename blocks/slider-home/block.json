@@ -1,0 +1,15 @@
+{
+    "name": "acf/slider-home",
+    "title": "Slider Home",
+    "description": "Pole z sliderem strona główna",
+    "category": "formatting",
+    "icon": "embed-photo",
+    "keywords": ["slider"],
+    "acf": {
+        "mode": "preview", 
+        "renderTemplate": "slider-home.php"
+    },
+    "supports": {
+        "anchor": true
+    }
+}

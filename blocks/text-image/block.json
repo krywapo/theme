@@ -1,0 +1,15 @@
+{
+    "name": "acf/text-image",
+    "title": "Zdjęcie tekst",
+    "description": "Pole Zdjęcie tekst",
+    "category": "formatting",
+    "icon": "media-text",
+    "keywords": ["text_image"],
+    "acf": {
+        "mode": "preview", 
+        "renderTemplate": "text-image.php"
+    },
+    "supports": {
+        "anchor": true
+    }
+}

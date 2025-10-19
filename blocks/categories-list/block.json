@@ -1,0 +1,15 @@
+{
+    "name": "acf/categories-list",
+    "title": "Lista kategorii",
+    "description": "Pole z listą Kategoriami",
+    "category": "categories-list",
+    "icon": "editor-ul",
+    "keywords": ["categories-list"],
+    "acf": {
+        "mode": "preview", 
+        "renderTemplate": "categories-list.php"
+    },
+    "supports": {
+        "anchor": true
+    }
+}

@@ -1,0 +1,15 @@
+{
+    "name": "acf/info-block",
+    "title": "Blok informacyjny",
+    "description": "Blok informacyjny",
+    "category": "formatting",
+    "icon": "info",
+    "keywords": ["info-block"],
+    "acf": {
+        "mode": "preview", 
+        "renderTemplate": "info-block.php"
+    },
+    "supports": {
+        "anchor": true
+    }
+}
